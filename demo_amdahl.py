@@ -3,7 +3,6 @@
   DEMOSTRACIÓN DE LA LEY DE AMDAHL
   Materia: Programación Concurrente
   Tema: 1.5 The harsh realities of parallelization
-  Libro: The Art of Multiprocessor Programming (Herlihy & Shavit)
 =============================================================================
 
   ¿QUÉ ES LA LEY DE AMDAHL?
